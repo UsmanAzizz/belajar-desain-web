@@ -1,0 +1,68 @@
+import React, { useState, useEffect } from 'react';
+import Navbar from './components/Navbar';
+import Sidebar, { courseModules } from './components/Sidebar';
+import Dashboard from './components/Dashboard';
+import NavbarLesson from './components/NavbarLesson';
+import SidebarLesson from './components/SidebarLesson';
+import ButtonLesson from './components/ButtonLesson';
+import TextFieldLesson from './components/TextFieldLesson';
+import CardLesson from './components/CardLesson';
+import PlaceholderLesson from './components/PlaceholderLesson';
+import './App.css';
+
+// Extract all lesson IDs and titles from courseModules for easy lookup
+const allLessons = courseModules.reduce((acc, module) => {
+  return acc.concat(module.lessons);
+}, []);
+const lessonIds = allLessons.map(l => l.id);
+
+function App() {
+  const [activeMenu, setActiveMenu] = useState('intro');
+  const [isLearnMode, setIsLearnMode] = useState(true);
+  
+  const [visitedLessons, setVisitedLessons] = useState(() => {
+    const saved = localStorage.getItem('visitedLessons');
+    return saved ? JSON.parse(saved) : [];
+  });
+
+  useEffect(() => {
+    if (lessonIds.includes(activeMenu) && !visitedLessons.includes(activeMenu)) {
+      const updatedVisited = [...visitedLessons, activeMenu];
+      setVisitedLessons(updatedVisited);
+      localStorage.setItem('visitedLessons', JSON.stringify(updatedVisited));
+    }
+  }, [activeMenu, visitedLessons]);
+
+  const activeLessonData = allLessons.find(l => l.id === activeMenu) || allLessons[0];
+
+  const renderContent = () => {
+    switch (activeMenu) {
+      case 'intro': return <Dashboard onSelect={setActiveMenu} visitedLessons={visitedLessons} />;
+      case 'navbar': return <NavbarLesson isLearnMode={isLearnMode} />;
+      case 'sidebar': return <SidebarLesson isLearnMode={isLearnMode} />;
+      case 'button': return <ButtonLesson isLearnMode={isLearnMode} />;
+      case 'textfield': return <TextFieldLesson isLearnMode={isLearnMode} />;
+      case 'card': return <CardLesson isLearnMode={isLearnMode} />;
+      default: return <PlaceholderLesson isLearnMode={isLearnMode} title={activeLessonData.title} />;
+    }
+  };
+
+  return (
+    <div className={`app-container ${!isLearnMode ? 'preview-mode-active' : ''}`}>
+      <Navbar 
+        isLearnMode={isLearnMode} 
+        setIsLearnMode={setIsLearnMode}
+        showToggle={activeMenu !== 'intro'}
+      />
+      <div className="main-layout">
+        <Sidebar activeMenu={activeMenu} setActiveMenu={setActiveMenu} />
+        
+        <main className="content-area">
+          {renderContent()}
+        </main>
+      </div>
+    </div>
+  );
+}
+
+export default App;

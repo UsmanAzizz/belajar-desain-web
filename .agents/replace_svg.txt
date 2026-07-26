@@ -1,0 +1,30 @@
+        {/* SVG Garis Penghubung (Z-Index 3 agar melintas DI ATAS miniatur) */}
+        <svg width="100%" height="100%" style={{ position: 'absolute', top: 0, left: 0, pointerEvents: 'none', zIndex: 3 }}>
+          {/* L1: Navbar */}
+          <path d="M 130,85 L 216,85" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="216" cy="85" r="4" fill="#0ea5e9" />
+          
+          {/* L2: Breadcrumb */}
+          <path d="M 130,165 L 162,165 Q 170,165 170,157 L 170,133 Q 170,125 178,125 L 340,125" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="340" cy="125" r="4" fill="#0ea5e9" />
+          
+          {/* L3: Sidebar */}
+          <path d="M 130,245 L 142,245 Q 150,245 150,237 L 150,141 Q 150,133 158,133 L 260,133" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="260" cy="133" r="4" fill="#0ea5e9" />
+          
+          {/* L4: Footer */}
+          <path d="M 130,325 L 182,325 Q 190,325 190,333 L 190,352 Q 190,360 198,360 L 480,360" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="480" cy="360" r="4" fill="#0ea5e9" />
+
+          {/* R1: Konten Utama */}
+          <path d="M 770,85 L 758,85 Q 750,85 750,93 L 750,107 Q 750,115 742,115 L 675,115" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="675" cy="115" r="4" fill="#0ea5e9" />
+          
+          {/* R2: Container */}
+          <path d="M 770,165 L 738,165 Q 730,165 730,173 L 730,187 Q 730,195 722,195 L 630,195" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="630" cy="195" r="4" fill="#0ea5e9" />
+          
+          {/* R3: Grid & Kolom */}
+          <path d="M 770,245 L 718,245 Q 710,245 710,253 L 710,257 Q 710,265 702,265 L 610,265" fill="none" stroke="#94a3b8" strokeWidth="2" strokeDasharray="4 4" />
+          <circle cx="610" cy="265" r="4" fill="#0ea5e9" />
+        </svg>
