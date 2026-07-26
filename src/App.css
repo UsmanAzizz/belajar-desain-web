@@ -53,10 +53,27 @@ body {
   border: 1px solid var(--border-color);
 }
 
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-  .main-layout {
-    flex-direction: column-reverse; /* Sidebar moves to bottom on mobile */
+/* Auto Rotate 90deg on Mobile Portrait */
+@media screen and (max-width: 768px) and (orientation: portrait) {
+  html, body {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #root {
+    /* Virtual resolution: 1.5873x the screen size (1 / 0.63) */
+    /* This gives a tight desktop height of ~619px on phones */
+    width: 158.73vh;
+    height: 158.73vw;
+    position: absolute;
+    top: 0;
+    left: 100vw;
+    /* Scale down by 0.63 to exactly fit the 100vw/100vh physical screen */
+    transform: scale(0.63) rotate(90deg);
+    transform-origin: top left;
+    overflow: hidden;
   }
 }

@@ -71,17 +71,3 @@
   transform: translateX(0);
   opacity: 1;
 }
-
-
-/* Mobile Responsive Dashboard Fixes */
-@media (max-width: 768px) {
-  .dashboard-container h1 {
-    font-size: 24px !important;
-    text-align: center;
-    padding: 0 16px;
-  }
-  .dashboard-container {
-    padding: 20px 0 !important;
-    min-height: auto !important;
-  }
-}
