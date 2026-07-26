@@ -7,6 +7,11 @@ import SidebarLesson from './components/SidebarLesson';
 import ButtonLesson from './components/ButtonLesson';
 import TextFieldLesson from './components/TextFieldLesson';
 import CardLesson from './components/CardLesson';
+import MainContentLesson from './components/MainContentLesson';
+import FooterLesson from './components/FooterLesson';
+import ContainerLesson from './components/ContainerLesson';
+import GridLesson from './components/GridLesson';
+import BreadcrumbLesson from './components/BreadcrumbLesson';
 import PlaceholderLesson from './components/PlaceholderLesson';
 import './App.css';
 
@@ -43,6 +48,11 @@ function App() {
       case 'button': return <ButtonLesson isLearnMode={isLearnMode} />;
       case 'textfield': return <TextFieldLesson isLearnMode={isLearnMode} />;
       case 'card': return <CardLesson isLearnMode={isLearnMode} />;
+      case 'maincontent': return <MainContentLesson isLearnMode={isLearnMode} />;
+      case 'footer': return <FooterLesson isLearnMode={isLearnMode} />;
+      case 'container': return <ContainerLesson isLearnMode={isLearnMode} />;
+      case 'grid': return <GridLesson isLearnMode={isLearnMode} />;
+      case 'breadcrumb': return <BreadcrumbLesson isLearnMode={isLearnMode} />;
       default: return <PlaceholderLesson isLearnMode={isLearnMode} title={activeLessonData.title} />;
     }
   };

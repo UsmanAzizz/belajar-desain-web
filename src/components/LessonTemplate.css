@@ -14,18 +14,39 @@
 .lesson-header {
   padding: 16px 24px;
   flex-shrink: 0;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.lesson-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: linear-gradient(to bottom, #0284c7, #38bdf8);
 }
 
 .header-top h2 {
-  color: var(--text-dark);
-  font-size: 1.35rem;
-  margin-bottom: 8px;
+  color: #0f172a;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .concept-content {
-  line-height: 1.5;
-  font-size: 0.95rem;
-  color: var(--text-main);
+  line-height: 1.6;
+  font-size: 1.05rem;
+  color: #475569;
 }
 
 .side-by-side {
@@ -158,15 +179,15 @@
 
 /* Pola C: dashed borders for learn mode */
 .learn-mode .annotated-element {
-  outline: 2px dashed #94a3b8;
-  outline-offset: -2px;
+  outline: 1px dashed #94a3b8;
+  outline-offset: -1px;
   position: relative;
   transition: all 0.3s;
 }
 
 .learn-mode .annotated-element.highlighted {
-  outline: 2px solid var(--primary-color);
-  outline-offset: -2px;
+  outline: 1px solid var(--primary-color);
+  outline-offset: -1px;
   background-color: rgba(14, 165, 233, 0.15);
   box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.25);
   z-index: 10;
@@ -219,7 +240,7 @@
 .annotation-hint {
   font-size: 0.8rem;
   color: var(--text-muted);
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .annotation-list {

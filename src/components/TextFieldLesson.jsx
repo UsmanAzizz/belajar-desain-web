@@ -59,7 +59,7 @@ const TextFieldLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
             onMouseLeave={() => learnMode && setActiveAnnotation(null)}
             style={{ 
               display: 'flex', alignItems: 'center',
-              border: (activeAnnotation === 'tf-border' || (isFocused && !learnMode)) ? '2px solid #0ea5e9' : '1px solid #cbd5e1',
+              border: (activeAnnotation === 'tf-border' || (isFocused && !learnMode)) ? '1px solid #0ea5e9' : '1px solid #cbd5e1',
               borderRadius: '8px', padding: '12px', transition: 'all 0.2s',
               boxShadow: (activeAnnotation === 'tf-border' || (isFocused && !learnMode)) ? '0 0 0 4px rgba(14, 165, 233, 0.1)' : 'none',
               backgroundColor: '#f8fafc'

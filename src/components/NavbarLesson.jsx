@@ -23,7 +23,7 @@ const NavbarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
 
   const concept = (
     <p>
-      <strong>Navbar</strong> adalah menu yang menempel di bagian paling atas. Bayangkan seperti papan penunjuk jalan utama.
+      Bilah paling atas untuk menaruh logo dan tautan penting agar pengguna dapat bernavigasi dengan cepat.
     </p>
   );
 
@@ -86,30 +86,21 @@ const NavbarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           </ul>
         </nav>
         
-        <div style={{ flex: 1, padding: '20px', backgroundColor: learnMode ? 'transparent' : '#f8fafc', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          {!learnMode ? (
-            <div style={{
-              width: '100%', maxWidth: '350px', minHeight: '120px',
-              backgroundColor: '#f0f9ff', border: '2px solid #0ea5e9',
-              borderRadius: '12px', display: 'flex', flexDirection: 'column', 
-              alignItems: 'center', justifyContent: 'center',
-              transition: 'all 0.3s'
-            }}>
-              <h2 style={{ color: '#0369a1', fontSize: '1.35rem', margin: 0 }}>Halaman {activePage}</h2>
-              <p style={{ color: '#0ea5e9', marginTop: '8px', fontSize: '0.85rem' }}>Konten berhasil dimuat.</p>
-            </div>
-          ) : (
-            <div style={{
-              width: '100%', maxWidth: '350px', minHeight: '120px',
-              backgroundColor: 'rgba(248, 250, 252, 0.6)',
-              border: '2px solid #e2e8f0',
-              borderRadius: '12px', display: 'flex', flexDirection: 'column', 
-              alignItems: 'center', justifyContent: 'center', color: '#94a3b8'
-            }}>
-              <Monitor size={28} style={{ opacity: 0.5, marginBottom: '8px' }} />
-              <span style={{ fontWeight: '600', fontSize: '0.9rem' }}>Area Konten (Standby)</span>
-            </div>
-          )}
+        <div style={{ display: 'flex', flex: 1, backgroundColor: '#f1f5f9' }}>
+          <div style={{ flex: 1, padding: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            {!learnMode ? (
+              <div style={{
+                width: '100%', maxWidth: '350px', minHeight: '120px',
+                backgroundColor: '#f0f9ff', border: '1px solid #0ea5e9',
+                borderRadius: '12px', display: 'flex', flexDirection: 'column', 
+                alignItems: 'center', justifyContent: 'center',
+                transition: 'all 0.3s'
+              }}>
+                <h2 style={{ color: '#0369a1', fontSize: '1.35rem', margin: 0 }}>Halaman {activePage}</h2>
+                <p style={{ color: '#0ea5e9', marginTop: '8px', fontSize: '0.85rem' }}>Konten berhasil dimuat.</p>
+              </div>
+            ) : null}
+          </div>
         </div>
       </div>
     );
