@@ -6,7 +6,7 @@ const Dashboard = ({ onSelect, visitedLessons }) => {
   const [showDetails, setShowDetails] = useState(false);
 
   return (
-    <div className="dashboard-container" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', minHeight: 'calc(100vh - 100px)', padding: '40px 0' }}>
+    <div className="dashboard-container" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', width: '100%', minHeight: 'calc(100vh - 100px)', padding: '40px 0', overflowX: 'hidden' }}>
       <h1 style={{ marginBottom: '16px', fontSize: '36px', fontWeight: '900', letterSpacing: '-1px', color: '#0284c7', zIndex: 5 }}>Layout Default Website</h1>
       
       <button 
@@ -27,13 +27,16 @@ const Dashboard = ({ onSelect, visitedLessons }) => {
       >
         {showDetails ? 'Sembunyikan Keterangan' : 'Tampilkan Keterangan'}
       </button>
-      {/* Infografis Diorama UI */}
-      <div style={{
-        position: 'relative',
-        width: '900px',
-        height: '450px',
-        overflow: 'hidden'
-      }}>
+      {/* Infografis Diorama UI (Bisa digeser di HP) */}
+      <div style={{ width: '100%', overflowX: 'auto', padding: '0 16px' }}>
+        <div style={{
+          position: 'relative',
+          width: '900px',
+          minWidth: '900px',
+          height: '450px',
+          overflow: 'hidden',
+          margin: '0 auto'
+        }}>
         {showDetails && (
           <>
             {/* SVG Garis Penghubung (Z-Index 3 agar melintas DI ATAS miniatur) */}
@@ -156,7 +159,7 @@ const Dashboard = ({ onSelect, visitedLessons }) => {
             </div>
           </div>
         </div>
-
+        </div>
       </div>
     </div>
   );

@@ -1,14 +1,15 @@
 import React from 'react';
-import { BookMarked, LogOut, Eye, Edit3 } from 'lucide-react';
+import { Eye, Edit3 } from 'lucide-react';
 import './Navbar.css';
 
 const Navbar = ({ isLearnMode, setIsLearnMode, showToggle }) => {
   return (
     <nav className="main-navbar">
-      <div className="navbar-brand">
-        <BookMarked size={28} className="brand-icon" />
+            <div className="navbar-brand">
+        <img src="/logo.png" alt="Logo" style={{ height: '32px' }} />
         <h1>UI Master SMK</h1>
       </div>
+
       
       <div className="navbar-actions">
         {showToggle && (
@@ -27,9 +28,6 @@ const Navbar = ({ isLearnMode, setIsLearnMode, showToggle }) => {
             </button>
           </div>
         )}
-        <button className="icon-button logout-btn" title="Keluar">
-          <LogOut size={24} />
-        </button>
       </div>
     </nav>
   );

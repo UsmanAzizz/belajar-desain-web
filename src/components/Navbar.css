@@ -83,3 +83,22 @@
   color: var(--primary-dark);
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
+
+
+/* Mobile Responsive Navbar Fixes */
+@media (max-width: 768px) {
+  .main-navbar {
+    padding: 0 12px;
+  }
+  .navbar-brand h1 {
+    display: none; /* Hide title text on mobile to save space, only show logo */
+  }
+  .global-mode-toggle .toggle-btn {
+    font-size: 0; /* Hide text, keep only icon */
+    padding: 8px;
+    gap: 0;
+  }
+  .navbar-actions {
+    gap: 8px;
+  }
+}
