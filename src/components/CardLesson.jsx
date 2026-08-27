@@ -42,8 +42,8 @@ const CardLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
         <div 
           className={getElClass('card-border')}
           data-label="Border & Shadow"
-          onMouseEnter={() => learnMode && setActiveAnnotation('card-border')}
-          onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('card-border'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           onClick={() => !learnMode && setSelected(!selected)}
           style={{ 
             width: '280px', backgroundColor: 'white', borderRadius: '12px', 
@@ -62,15 +62,15 @@ const CardLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
           <div 
             className={getElClass('card-content')}
             data-label="Padding Konten"
-            onMouseEnter={() => learnMode && setActiveAnnotation('card-content')}
-            onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('card-content'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ padding: '16px 20px' }}
           >
             <div
               className={getElClass('card-hierarchy')}
               data-label="Hirarki Visual"
-              onMouseEnter={() => learnMode && setActiveAnnotation('card-hierarchy')}
-              onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('card-hierarchy'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             >
               <h3 style={{ fontSize: '1.2rem', color: '#0f172a', marginBottom: '8px' }}>Pentingnya UI Design</h3>
               <p style={{ fontSize: '0.85rem', color: '#64748b', lineHeight: '1.5', marginBottom: '16px' }}>

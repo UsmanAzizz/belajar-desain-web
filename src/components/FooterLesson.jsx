@@ -52,8 +52,8 @@ const FooterLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
         <div 
           className={getElClass('ft-bg')}
           data-label="Background Footer"
-          onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-bg'); }}
-          onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-bg'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           style={{ 
           backgroundColor: '#ffffff', 
           borderTop: '1px solid #e2e8f0', 
@@ -65,8 +65,8 @@ const FooterLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <div 
             className={getElClass('ft-brand')}
             data-label="Copyright"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-brand'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-brand'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ padding: '8px', borderRadius: '4px' }}
           >
             <div style={{ width: '120px', height: '12px', backgroundColor: '#94a3b8', borderRadius: '4px' }} />
@@ -75,8 +75,8 @@ const FooterLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <div 
             className={getElClass('ft-links')}
             data-label="Tautan Bawah"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-links'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ft-links'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ display: 'flex', gap: '16px', padding: '8px', borderRadius: '4px' }}
           >
             <div style={{ width: '60px', height: '12px', backgroundColor: '#cbd5e1', borderRadius: '4px' }} />

@@ -45,8 +45,8 @@ const NavbarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
         <nav 
           className={getElClass('background')}
           data-label="Background Navbar"
-          onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('background'); }}
-          onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('background'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           style={{ 
             display: 'flex', 
             justifyContent: 'space-between', 
@@ -62,8 +62,8 @@ const NavbarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <div 
             className={getElClass('brand')}
             data-label="Brand/Logo"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('brand'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('brand'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleMenuClick('Beranda')}
             style={{ fontWeight: '700', fontSize: '1.25rem', color: '#0284c7', display: 'flex', alignItems: 'center', gap: '8px', padding: '4px', cursor: learnMode ? 'default' : 'pointer' }}
           >
@@ -73,8 +73,8 @@ const NavbarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <ul 
             className={getElClass('menu')}
             data-label="Link Navigasi"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('menu'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('menu'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               listStyle: 'none', display: 'flex', gap: '24px', margin: 0, padding: '8px',
               fontSize: '0.95rem', fontWeight: '500'

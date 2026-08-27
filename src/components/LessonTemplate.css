@@ -1,4 +1,4 @@
-.lesson-container {
+﻿.lesson-container {
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -180,16 +180,16 @@
 /* Pola C: dashed borders for learn mode */
 .learn-mode .annotated-element {
   outline: 1px dashed #94a3b8;
-  outline-offset: -1px;
+  outline-offset: -2px;
   position: relative;
   transition: all 0.3s;
 }
 
 .learn-mode .annotated-element.highlighted {
-  outline: 1px solid var(--primary-color);
-  outline-offset: -1px;
-  background-color: rgba(14, 165, 233, 0.15);
-  box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.25);
+  outline: 2px solid var(--primary-color);
+  outline-offset: -2px;
+  background-color: rgba(14, 165, 233, 0.2);
+  box-shadow: 0 0 0 6px rgba(14, 165, 233, 0.35);
   z-index: 10;
 }
 

@@ -44,8 +44,8 @@ const ContainerLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
         <div 
           className={getElClass('ct-margin')}
           data-label="Margin Auto (Kiri Kanan)"
-          onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ct-margin'); }}
-          onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ct-margin'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           style={{ 
             height: '100%',
             width: '100%',
@@ -57,8 +57,8 @@ const ContainerLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
           <div 
             className={getElClass('ct-box')}
             data-label="Container (Max-Width)"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ct-box'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('ct-box'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{
               width: '60%',
               height: '70%',

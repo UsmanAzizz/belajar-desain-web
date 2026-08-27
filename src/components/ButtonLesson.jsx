@@ -50,8 +50,8 @@ const ButtonLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <button 
             className={getElClass('secondary-btn')}
             data-label="Secondary"
-            onMouseEnter={() => learnMode && setActiveAnnotation('secondary-btn')}
-            onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('secondary-btn'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleClick('secondary')}
             style={{ 
               padding: '12px 24px', backgroundColor: '#f1f5f9', color: '#475569', border: 'none', 
@@ -67,8 +67,8 @@ const ButtonLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <button 
             className={`${getElClass('primary-btn')} ${activeAnnotation === 'hover-state' ? 'force-hover' : ''}`}
             data-label="Primary"
-            onMouseEnter={() => learnMode && setActiveAnnotation('primary-btn')}
-            onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('primary-btn'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleClick('primary')}
             style={{ 
               padding: '12px 24px', 
@@ -88,8 +88,8 @@ const ButtonLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode 
           <div 
               className={getElClass('hover-state')}
               data-label="Hover State"
-              onMouseEnter={() => setActiveAnnotation('hover-state')}
-              onMouseLeave={() => setActiveAnnotation(null)}
+              onMouseMove={(e) => { e.stopPropagation(); setActiveAnnotation('hover-state'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); setActiveAnnotation(null); }}
               style={{ padding: '16px', border: '1px dashed #cbd5e1', borderRadius: '8px', color: '#64748b', fontSize: '0.85rem' }}
           >
             Coba arahkan panah mouse ke tombol biru!

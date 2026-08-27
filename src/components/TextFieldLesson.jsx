@@ -45,8 +45,8 @@ const TextFieldLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
           <label 
             className={getElClass('tf-label')}
             data-label="Label"
-            onMouseEnter={() => learnMode && setActiveAnnotation('tf-label')}
-            onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('tf-label'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ fontSize: '0.9rem', fontWeight: '600', color: '#334155' }}
           >
             Alamat Email
@@ -55,8 +55,8 @@ const TextFieldLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
           <div 
             className={getElClass('tf-border')}
             data-label="Border Aktif (Focus)"
-            onMouseEnter={() => learnMode && setActiveAnnotation('tf-border')}
-            onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('tf-border'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               display: 'flex', alignItems: 'center',
               border: (activeAnnotation === 'tf-border' || (isFocused && !learnMode)) ? '1px solid #0ea5e9' : '1px solid #cbd5e1',
@@ -69,8 +69,8 @@ const TextFieldLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMo
               type="text" 
               className={getElClass('tf-placeholder')}
               data-label="Placeholder"
-              onMouseEnter={() => learnMode && setActiveAnnotation('tf-placeholder')}
-              onMouseLeave={() => learnMode && setActiveAnnotation(null)}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('tf-placeholder'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               onFocus={() => !learnMode && setIsFocused(true)}
               onBlur={() => !learnMode && setIsFocused(false)}
               value={val}

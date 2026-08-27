@@ -53,16 +53,16 @@ const BreadcrumbLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnM
           <div 
             className={getElClass('bc-container')}
             data-label="Wadah Breadcrumb"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-container'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-container'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '14px', padding: '8px', borderRadius: '4px' }}
           >
             
             <div 
               className={getElClass('bc-home')}
               data-label="Akar/Root"
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-home'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-home'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{ display: 'flex', alignItems: 'center', gap: '4px', color: '#0ea5e9', cursor: 'pointer', padding: '4px 8px', borderRadius: '4px' }}
             >
               <Home size={16} />
@@ -72,8 +72,8 @@ const BreadcrumbLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnM
             <div 
               className={getElClass('bc-separator')}
               data-label="Pemisah"
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-separator'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-separator'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{ display: 'flex', alignItems: 'center', color: '#94a3b8', padding: '4px' }}
             >
               <ChevronRight size={16} />
@@ -81,8 +81,8 @@ const BreadcrumbLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnM
 
             <div 
               className={getElClass('bc-home')} /* Can reuse the same annotation or treat as parent */
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-home'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-home'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{ display: 'flex', alignItems: 'center', color: '#0ea5e9', cursor: 'pointer', padding: '4px 8px', borderRadius: '4px' }}
             >
               <span>Dashboard</span>
@@ -90,8 +90,8 @@ const BreadcrumbLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnM
 
             <div 
               className={getElClass('bc-separator')}
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-separator'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-separator'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{ display: 'flex', alignItems: 'center', color: '#94a3b8', padding: '4px' }}
             >
               <ChevronRight size={16} />
@@ -100,8 +100,8 @@ const BreadcrumbLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnM
             <div 
               className={getElClass('bc-current')}
               data-label="Halaman Saat Ini"
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-current'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('bc-current'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{ display: 'flex', alignItems: 'center', color: '#334155', fontWeight: 'bold', padding: '4px 8px', borderRadius: '4px' }}
             >
               <span>Pengaturan Akun</span>

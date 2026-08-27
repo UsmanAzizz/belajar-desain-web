@@ -41,8 +41,8 @@ const MainContentLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearn
           <div 
             className={getElClass('mc-spacing')}
             data-label="Padding Area"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('mc-spacing'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('mc-spacing'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               flex: 1, 
               padding: '24px', 
@@ -54,8 +54,8 @@ const MainContentLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearn
             <div 
               className={getElClass('mc-area')}
               data-label="Konten Utama"
-              onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('mc-area'); }}
-              onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+              onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('mc-area'); }}
+              onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
               style={{
                 backgroundColor: '#ffffff',
                 border: '1px solid #e2e8f0',

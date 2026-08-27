@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Sidebar, { courseModules } from './components/Sidebar';
 import Dashboard from './components/Dashboard';
@@ -12,6 +12,14 @@ import FooterLesson from './components/FooterLesson';
 import ContainerLesson from './components/ContainerLesson';
 import GridLesson from './components/GridLesson';
 import BreadcrumbLesson from './components/BreadcrumbLesson';
+import DropdownLesson from './components/DropdownLesson';
+import ModalLesson from './components/ModalLesson';
+import TabLesson from './components/TabLesson';
+import TableLesson from './components/TableLesson';
+import PaginationLesson from './components/PaginationLesson';
+import TooltipLesson from './components/TooltipLesson';
+import AlertBannerLesson from './components/AlertBannerLesson';
+import ToastLesson from './components/ToastLesson';
 import PlaceholderLesson from './components/PlaceholderLesson';
 import './App.css';
 
@@ -53,6 +61,14 @@ function App() {
       case 'container': return <ContainerLesson isLearnMode={isLearnMode} />;
       case 'grid': return <GridLesson isLearnMode={isLearnMode} />;
       case 'breadcrumb': return <BreadcrumbLesson isLearnMode={isLearnMode} />;
+      case 'dropdown': return <DropdownLesson isLearnMode={isLearnMode} />;
+      case 'modal': return <ModalLesson isLearnMode={isLearnMode} />;
+      case 'tab': return <TabLesson isLearnMode={isLearnMode} />;
+      case 'table': return <TableLesson isLearnMode={isLearnMode} />;
+      case 'pagination': return <PaginationLesson isLearnMode={isLearnMode} />;
+      case 'tooltip': return <TooltipLesson isLearnMode={isLearnMode} />;
+      case 'alertbanner': return <AlertBannerLesson isLearnMode={isLearnMode} />;
+      case 'toast': return <ToastLesson isLearnMode={isLearnMode} />;
       default: return <PlaceholderLesson isLearnMode={isLearnMode} title={activeLessonData.title} />;
     }
   };
@@ -76,3 +92,4 @@ function App() {
 }
 
 export default App;
+

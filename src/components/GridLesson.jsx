@@ -43,8 +43,8 @@ const GridLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
         <div 
           className={getElClass('gl-gap')}
           data-label="Sistem Grid (Gap 24px)"
-          onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-gap'); }}
-          onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-gap'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           style={{ 
             display: 'flex', 
             gap: '24px', 
@@ -59,8 +59,8 @@ const GridLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
           <div 
             className={getElClass('gl-col')}
             data-label="Kolom 1"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               flex: 1, 
               height: '100px', 
@@ -82,8 +82,8 @@ const GridLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
           <div 
             className={getElClass('gl-col')}
             data-label="Kolom 2"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               flex: 1, 
               height: '100px', 
@@ -105,8 +105,8 @@ const GridLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode })
           <div 
             className={getElClass('gl-col')}
             data-label="Kolom 3"
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('gl-col'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             style={{ 
               flex: 1, 
               height: '100px', 

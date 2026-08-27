@@ -58,8 +58,8 @@ const SidebarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode
         <aside 
           className={getElClass('sidebar-container')}
           data-label="Wadah Sidebar"
-          onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('sidebar-container'); }}
-          onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+          onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation('sidebar-container'); }}
+          onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
           style={{ 
             width: '160px', backgroundColor: '#ffffff', borderRight: '1px solid #e2e8f0',
             padding: '24px 16px', display: 'flex', flexDirection: 'column', gap: '8px',
@@ -71,8 +71,8 @@ const SidebarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode
           <div 
             className={activeTab === 'beranda' ? getElClass('menu-active') : getElClass('menu-item')}
             data-label={activeTab === 'beranda' ? "Menu Aktif" : "Item Menu"}
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'beranda' ? 'menu-active' : 'menu-item'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'beranda' ? 'menu-active' : 'menu-item'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleTabClick('beranda')}
             style={itemStyle('beranda')}
           >
@@ -82,8 +82,8 @@ const SidebarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode
           <div 
             className={activeTab === 'siswa' ? getElClass('menu-active') : getElClass('menu-item')}
             data-label={activeTab === 'siswa' ? "Menu Aktif" : "Item Menu"}
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'siswa' ? 'menu-active' : 'menu-item'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'siswa' ? 'menu-active' : 'menu-item'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleTabClick('siswa')}
             style={itemStyle('siswa')}
           >
@@ -93,8 +93,8 @@ const SidebarLesson = ({ onNext, onPrev, currentIndex, totalLessons, isLearnMode
           <div 
             className={activeTab === 'pengaturan' ? getElClass('menu-active') : getElClass('menu-item')}
             data-label={activeTab === 'pengaturan' ? "Menu Aktif" : "Item Menu"}
-            onMouseOver={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'pengaturan' ? 'menu-active' : 'menu-item'); }}
-            onMouseOut={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
+            onMouseMove={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(activeTab === 'pengaturan' ? 'menu-active' : 'menu-item'); }}
+            onMouseLeave={(e) => { e.stopPropagation(); learnMode && setActiveAnnotation(null); }}
             onClick={() => handleTabClick('pengaturan')}
             style={itemStyle('pengaturan')}
           >
